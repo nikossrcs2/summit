@@ -1,4 +1,8 @@
 nyasami/ksign //the best signer out there - comes pre loaded with a cert
 nikossrcs2/playbox //my own app
-FrizzleM/SideInstaller //Install sidestore locally only
+FrizzleM/SideInstaller //Install sidestore pcless
 nikossrcs2/ParaChat //A secure messaging app
+ppy/osu //Rythm is just a click away
+LiveContainer/LiveContainer //Run different apps.. inside one app!
+StikDebug/StikDebug //Enable Local Debugging, JIT enabler
+Manic-EMU/ManicEMU //A multi core emulator
