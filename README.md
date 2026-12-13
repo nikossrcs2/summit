@@ -25,7 +25,7 @@ Soon™
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=nikos-projects%2Fipa-distributor&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=nikossrcs2%2Fsummit&type=date&legend=top-left">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nikos-projects/ipa-distributor&type=date&theme=dark&legend=top-left" />
    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nikos-projects/ipa-distributor&type=date&legend=top-left" />
